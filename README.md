@@ -1,5 +1,6 @@
 ## Yahallo 
-![Views](https://komarev.com/ghpvc/?username=friesthesalty)
+<!-- ![Views](https://komarev.com/ghpvc/?username=friesthesalty) -->
+[![My Skills](https://skillicons.dev/icons?i=python,c,java,mysql,latex)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 <!--
 **friesthesalty/friesthesalty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
